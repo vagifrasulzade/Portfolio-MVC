@@ -1,0 +1,69 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - VR</title>
+    <link rel="stylesheet" href="~/css/output.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="~/Portfolio.styles.css" asp-append-version="true" />
+
+</head>
+<body class="bg-gray-900 text-gray-200 font-sans">
+    <header class="fixed w-full bg-gray-900/50 backdrop-blur-md z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a asp-controller="Home" asp-action="Index" class="flex items-center space-x-2">
+                <div class="w-10 h-10 rounded-full bg-gradient-to-r from-blue-500 to-purple-600 flex items-center justify-center text-white font-bold text-xl">VR</div>
+                <span class="text-xl font-bold">Vagif Rasulzade</span>
+            </a>
+            <div class="hidden md:flex space-x-8">
+                <a asp-controller="Home" asp-action="Index" class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">Home</a>
+                <a asp-controller="Home" asp-action="About" class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">About</a>
+                <a asp-controller="Home" asp-action="Skills" class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">Skills</a>
+                <a asp-controller="Home" asp-action="Education" class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">Eduction</a>
+                <a asp-controller="Home" asp-action="Contact" class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">Contact</a>
+            </div>
+
+            <!-- Mobile menu  -->
+            <button class="md:hidden focus:outline-none" id="menu-toggle">
+                <i data-feather="menu"></i>
+            </button>
+            
+        </div>
+            
+        
+        <!-- Mobile Menu -->
+        <div class="md:hidden hidden bg-gray-800 w-full" id="mobile-menu" aria-hidden="true">
+            <div class="px-6 py-4 flex flex-col space-y-4">
+                <a asp-controller="Home" asp-action="Index"   class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">Home</a>
+                <a asp-controller="Home" asp-action="About"  class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">About</a>
+                <a asp-controller="Home" asp-action="Skills"  class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">Skills</a>
+                <a asp-controller="Home" asp-action="Education"  class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">Eduction</a>
+                <a asp-controller="Home" asp-action="Contact"  class="relative after:content-[''] after:absolute after:w-0 after:h-[2px] after:-bottom-[2px] after:left-0 after:bg-gradient-to-r after:from-blue-500 after:to-violet-500 after:transition-all after:duration-300 hover:after:w-full">Contact</a>
+            </div>
+        </div>
+    </header>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+        
+    </div>
+
+    <!-- <footer class="bg-gray-800 py-12">
+        <div class="border-t border-gray-700 pt-8 text-center text-gray-400">
+            &copy; 2025 - Portfolio - <a asp-area="" asp-controller="Home" asp-action="Privacy">Privacy</a>
+        </div>
+    </footer> -->
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+
+
+
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
